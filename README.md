@@ -3,13 +3,6 @@
 Software Developer | Back-end & AI Enthusiast
 Sou desenvolvedor de software em formação, apaixonado por tecnologia
 
-<div data-importer="border">
-  <img style="100%" src="https://capsule-render.vercel.app/api?type=waving&height=107&section=header&reversal=true&fontSize=70&fontColor=FFFFFF&fontAlign=50&fontAlignY=50&stroke=-&descSize=20&descAlign=50&descAlignY=50&textBg=false&theme=cobalt"  />
-</div>
-
-###
-
-
 # Olá, eu sou Ricardo Almeida! 👋
 
 **Software Developer | Back-end | AI & Technology**
@@ -29,6 +22,9 @@ Sou apaixonado por tecnologia, desenvolvimento de software e empreendedorismo. B
 <div align="left">
   <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nodejs,java,python,postgres,docker,git,github,vscode" />
 
+</div>
+<div data-importer="border">
+  <img style="100%" src="https://capsule-render.vercel.app/api?type=waving&height=107&section=header&reversal=true&fontSize=70&fontColor=FFFFFF&fontAlign=50&fontAlignY=50&stroke=-&descSize=20&descAlign=50&descAlignY=50&textBg=false&theme=cobalt"  />
 </div>
 
 

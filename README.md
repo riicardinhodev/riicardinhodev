@@ -1,7 +1,3 @@
-## Hello, I'm Ricardo 👋
-
-Software Developer | Back-end & AI Enthusiast
-Sou desenvolvedor de software em formação, apaixonado por tecnologia
 
 # Olá, eu sou Ricardo Almeida! 👋
 

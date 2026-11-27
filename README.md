@@ -25,11 +25,7 @@
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="40" alt="java logo"  />
 </div>
 
-###
 
-<img data-importer="snake" src="https://raw.githubusercontent.com/riicardinhodev/riicardinhodev/snake-output/snake.svg" alt="Snake animation" />
-
-###
 <!--
 **riicardinhodev/riicardinhodev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
